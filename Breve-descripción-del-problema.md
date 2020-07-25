@@ -1,1 +1,3 @@
-Welcome to the Datos1.Proyecto2.BackEnd wiki!
+CookTime es una aplicación tipo red social para chefs, cocineros aficionados y empresas cuya implementación se hará mediante la arquitectura cliente-servidor utilizando un REST API. El problema planteado consiste en crear una aplicación para unir la comunidad de chefs, que sirva como una red social para cocineros alrededor del mundo, con el fin de compartir recetas y tips gastronómicos. El problema se divide en dos partes: _Back End_, el cual será abarcado en esta sección y el _Front End_ cuya descripción podrá ser accesada mediante el siguiente enlace: https://github.com/JuanIgnacioNavarro/P2D1Front.git.
+
+ 
