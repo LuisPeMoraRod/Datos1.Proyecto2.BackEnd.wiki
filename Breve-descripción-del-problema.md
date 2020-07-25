@@ -10,6 +10,6 @@ a ser una especie de muro que va a tener cada usuario y va a ser público para t
 
 **3. Creación de una empresa:** las empresas consisten en grupo de usuarios cuyo fin es tener contenido privado delas recetas que se comparta entre los miembros de empresa como el procedimiento e ingredientes, compartir recetas al público a nombre de la empresa, ser calificados y compartir su menú, el cual va a ser una agrupación de recetas. Una vez creado el perfil de la empresa, este va a contar con un perfil y un _board_ de MyMenu que va a poder ser visitado. Los usuarios regulares pueden calificar el restaurante mediante alguna puntuación.
  
-**4. Consultas: ** el servidor puede recibir consultas de recetas, personas y empresas, del cliente. Cuando el
+**4. Consultas:** el servidor puede recibir consultas de recetas, personas y empresas, del cliente. Cuando el
 servidor inicia obtiene la información y la guarda en diferentes tipos de árboles de búsqueda, los cuales van a funcionar para
 buscar la información.
