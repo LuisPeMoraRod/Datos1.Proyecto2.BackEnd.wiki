@@ -1,1 +1,1 @@
-https://juannava0208.atlassian.net/jira/software/projects/COOK/boards/1/roadmap
+https://juannava0208.atlassian.net/jira/software/projects/COOK/boards/1/roadmap?shared=&atlOrigin=eyJpIjoiYjY2MjY3Mzc2Njg4NDY3OTlmMzA4YjkyMzk3YWYzMTIiLCJwIjoiaiJ9
